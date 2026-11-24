@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.idea/
+build/
+app/build/
+captures/
+.cxx/
+.DS_Store
+
+# ===== BẢO MẬT: TUYỆT ĐỐI KHÔNG COMMIT =====
+local.properties
+keystore.properties
+*.jks
+*.keystore
+app/google-services.json
+
+# server
+server/data.json
+node_modules/

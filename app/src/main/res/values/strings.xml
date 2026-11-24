@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NgonNow</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="nav_profile">Cá nhân</string>
+</resources>

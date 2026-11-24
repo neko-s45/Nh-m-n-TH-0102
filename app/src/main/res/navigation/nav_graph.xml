@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- NGƯỜI 1 -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nhom.ngonnow.ui.auth.LoginFragment"
+        android:label="Đăng nhập">
+        <action android:id="@+id/action_login_to_register" app:destination="@id/registerFragment" />
+        <action android:id="@+id/action_login_to_forgot" app:destination="@id/forgotPasswordFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.nhom.ngonnow.ui.auth.RegisterFragment"
+        android:label="Đăng ký" />
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.nhom.ngonnow.ui.auth.ForgotPasswordFragment"
+        android:label="Quên mật khẩu" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nhom.ngonnow.ui.profile.ProfileFragment"
+        android:label="Cá nhân" />
+
+    <!-- NGƯỜI 2: thay bằng HomeFragment thật (và thêm DetailFragment) -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nhom.ngonnow.ui.placeholder.HomeFragment"
+        android:label="Trang chủ" />
+
+    <!-- NGƯỜI 3: thay bằng CartFragment, CheckoutFragment, OrdersFragment thật -->
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.nhom.ngonnow.ui.placeholder.CartFragment"
+        android:label="Giỏ hàng" />
+    <fragment
+        android:id="@+id/ordersFragment"
+        android:name="com.nhom.ngonnow.ui.placeholder.OrdersFragment"
+        android:label="Đơn hàng" />
+
+    <!-- Action toàn cục: sau khi đăng nhập / đăng xuất -->
+    <action
+        android:id="@+id/action_global_home"
+        app:destination="@id/homeFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+    <action
+        android:id="@+id/action_global_login"
+        app:destination="@id/loginFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+</navigation>

@@ -1,0 +1,1088 @@
+{
+  "categories": [
+    {
+      "name": "Tất cả",
+      "icon": "🍽️"
+    },
+    {
+      "name": "Combo & Deal",
+      "icon": "🏷️"
+    },
+    {
+      "name": "Fast Food",
+      "icon": "🍟"
+    },
+    {
+      "name": "Burger",
+      "icon": "🍔"
+    },
+    {
+      "name": "Gà rán",
+      "icon": "🍗"
+    },
+    {
+      "name": "Pizza",
+      "icon": "🍕"
+    },
+    {
+      "name": "Sushi",
+      "icon": "🍣"
+    },
+    {
+      "name": "Món Hàn",
+      "icon": "🥘"
+    },
+    {
+      "name": "Món Thái",
+      "icon": "🍛"
+    },
+    {
+      "name": "Lẩu",
+      "icon": "♨️"
+    },
+    {
+      "name": "Hải sản",
+      "icon": "🦐"
+    },
+    {
+      "name": "Bánh mì",
+      "icon": "🥖"
+    },
+    {
+      "name": "Healthy",
+      "icon": "🥑"
+    },
+    {
+      "name": "Cơm",
+      "icon": "🍚"
+    },
+    {
+      "name": "Bún / Phở",
+      "icon": "🍜"
+    },
+    {
+      "name": "Đồ uống",
+      "icon": "🥤"
+    },
+    {
+      "name": "Ăn vặt",
+      "icon": "🍢"
+    },
+    {
+      "name": "Đồ chay",
+      "icon": "🥗"
+    },
+    {
+      "name": "Tráng miệng",
+      "icon": "🍰"
+    }
+  ],
+  "foods": [
+    {
+      "id": "food-001",
+      "restaurant": "Bếp Nhà Xưa",
+      "dish": "Cơm tấm sườn bì chả",
+      "category": "Cơm",
+      "rating": 4.9,
+      "time": "20–25 phút",
+      "distance": "1.2 km",
+      "price": 45000,
+      "originalPrice": 62000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1677837914128-2367031a11e7?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-002",
+      "restaurant": "Phở Thìn 1982",
+      "dish": "Phở bò tái lăn đặc biệt",
+      "category": "Bún / Phở",
+      "rating": 4.8,
+      "time": "15–20 phút",
+      "distance": "0.8 km",
+      "price": 59000,
+      "originalPrice": 70000,
+      "discount": "-15%",
+      "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-003",
+      "restaurant": "Mì Trộn Góc Phố",
+      "dish": "Mì trộn xá xíu sốt cay",
+      "category": "Ăn vặt",
+      "rating": 4.7,
+      "time": "25–30 phút",
+      "distance": "2.4 km",
+      "price": 39000,
+      "originalPrice": 49000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1605311525808-ea0daef137b7?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-004",
+      "restaurant": "Bún Bò Cô Ba",
+      "dish": "Bún bò Huế full topping",
+      "category": "Bún / Phở",
+      "rating": 4.9,
+      "time": "20–30 phút",
+      "distance": "1.8 km",
+      "price": 55000,
+      "originalPrice": 65000,
+      "discount": "-15%",
+      "imageUrl": "https://images.unsplash.com/photo-1597345637412-9fd611e758f3?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-005",
+      "restaurant": "Chay An Nhiên",
+      "dish": "Bún rau nấm thanh vị",
+      "category": "Đồ chay",
+      "rating": 4.8,
+      "time": "25–35 phút",
+      "distance": "2.1 km",
+      "price": 42000,
+      "originalPrice": 52000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1589570658214-002314b1520f?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-006",
+      "restaurant": "Mộc Quán",
+      "dish": "Bún thịt nướng nem lụi",
+      "category": "Bún / Phở",
+      "rating": 4.6,
+      "time": "30–35 phút",
+      "distance": "3.2 km",
+      "price": 48000,
+      "originalPrice": 60000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1527997921830-de1cf1f9b430?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-007",
+      "restaurant": "Bun & Beef",
+      "dish": "Burger bò nướng phô mai",
+      "category": "Burger",
+      "rating": 4.9,
+      "time": "15–20 phút",
+      "distance": "1.1 km",
+      "price": 69000,
+      "originalPrice": 89000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1551782450-17144efb9c50?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-008",
+      "restaurant": "Stacked Burger",
+      "dish": "Double smash burger & fries",
+      "category": "Burger",
+      "rating": 4.8,
+      "time": "20–25 phút",
+      "distance": "1.7 km",
+      "price": 89000,
+      "originalPrice": 115000,
+      "discount": "-23%",
+      "imageUrl": "https://images.unsplash.com/photo-1648775170273-dcbe48fb12a0?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-009",
+      "restaurant": "Chicken Pop",
+      "dish": "Gà rán giòn sốt cay Hàn Quốc",
+      "category": "Gà rán",
+      "rating": 4.9,
+      "time": "20–30 phút",
+      "distance": "2.0 km",
+      "price": 79000,
+      "originalPrice": 99000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1730900737724-5b752e1ed3dd?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-010",
+      "restaurant": "Crunchy House",
+      "dish": "Combo 4 miếng gà & khoai chiên",
+      "category": "Gà rán",
+      "rating": 4.7,
+      "time": "25–30 phút",
+      "distance": "2.6 km",
+      "price": 129000,
+      "originalPrice": 165000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1633945488458-f8cc1f3a0144?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-011",
+      "restaurant": "Pizza Corner",
+      "dish": "Pizza pepperoni phô mai kéo sợi",
+      "category": "Pizza",
+      "rating": 4.8,
+      "time": "25–35 phút",
+      "distance": "2.3 km",
+      "price": 139000,
+      "originalPrice": 179000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1777397068383-409eee3d78af?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-012",
+      "restaurant": "Forno Italiano",
+      "dish": "Pizza hải sản sốt pesto",
+      "category": "Pizza",
+      "rating": 4.9,
+      "time": "30–40 phút",
+      "distance": "3.1 km",
+      "price": 159000,
+      "originalPrice": 199000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1617190055866-a579de31664e?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-013",
+      "restaurant": "Street Bites",
+      "dish": "Hot dog bò bằm & khoai chiên",
+      "category": "Fast Food",
+      "rating": 4.7,
+      "time": "15–25 phút",
+      "distance": "1.4 km",
+      "price": 59000,
+      "originalPrice": 75000,
+      "discount": "-21%",
+      "imageUrl": "https://images.unsplash.com/photo-1629390411759-66d56e76705c?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-014",
+      "restaurant": "Cheesy Fries",
+      "dish": "Khoai chiên phủ phô mai & xúc xích",
+      "category": "Fast Food",
+      "rating": 4.6,
+      "time": "15–20 phút",
+      "distance": "0.9 km",
+      "price": 49000,
+      "originalPrice": 65000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1762284513031-3d7ad15562bc?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-015",
+      "restaurant": "Sushi Mori",
+      "dish": "Combo sushi cá hồi 16 miếng",
+      "category": "Sushi",
+      "rating": 4.6,
+      "time": "15–25 phút",
+      "distance": "0.7 km",
+      "price": 159000,
+      "originalPrice": 239000,
+      "discount": "-33%",
+      "imageUrl": "https://images.unsplash.com/photo-1712725213572-443fe866a69a?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-016",
+      "restaurant": "Tokyo Roll",
+      "dish": "Deal 1+1 California roll",
+      "category": "Sushi",
+      "rating": 4.7,
+      "time": "20–30 phút",
+      "distance": "1.1 km",
+      "price": 119000,
+      "originalPrice": 238000,
+      "discount": "-50%",
+      "imageUrl": "https://images.unsplash.com/photo-1570010407126-ea435d529f21?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-017",
+      "restaurant": "Sashimi House",
+      "dish": "Set sashimi cá hồi tươi",
+      "category": "Sushi",
+      "rating": 4.8,
+      "time": "25–35 phút",
+      "distance": "1.5 km",
+      "price": 189000,
+      "originalPrice": 249000,
+      "discount": "-24%",
+      "imageUrl": "https://images.unsplash.com/photo-1556906851-99df9cb88ad2?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-018",
+      "restaurant": "Seoul Kitchen",
+      "dish": "Cơm trộn bò Bulgogi",
+      "category": "Món Hàn",
+      "rating": 4.9,
+      "time": "15–40 phút",
+      "distance": "1.9 km",
+      "price": 79000,
+      "originalPrice": 99000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1744870132190-5c02d3f8d9f9?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-019",
+      "restaurant": "Oppa Food",
+      "dish": "Combo tokbokki & chả cá",
+      "category": "Món Hàn",
+      "rating": 4.6,
+      "time": "20–25 phút",
+      "distance": "2.3 km",
+      "price": 89000,
+      "originalPrice": 125000,
+      "discount": "-29%",
+      "imageUrl": "https://images.unsplash.com/photo-1607492701914-4b00ed15ec94?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-020",
+      "restaurant": "Busan Table",
+      "dish": "Mì cay hải sản cấp độ 3",
+      "category": "Món Hàn",
+      "rating": 4.7,
+      "time": "25–30 phút",
+      "distance": "2.7 km",
+      "price": 69000,
+      "originalPrice": 85000,
+      "discount": "-19%",
+      "imageUrl": "https://images.unsplash.com/photo-1619967507829-03bf97b4fc2c?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-021",
+      "restaurant": "Bangkok Corner",
+      "dish": "Pad Thái tôm đặc biệt",
+      "category": "Món Thái",
+      "rating": 4.8,
+      "time": "15–35 phút",
+      "distance": "3.1 km",
+      "price": 75000,
+      "originalPrice": 95000,
+      "discount": "-21%",
+      "imageUrl": "https://images.unsplash.com/photo-1689742363298-5e0835a487c7?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-022",
+      "restaurant": "Siam Express",
+      "dish": "Cơm gà sốt Thái & trà tắc",
+      "category": "Món Thái",
+      "rating": 4.9,
+      "time": "20–40 phút",
+      "distance": "3.5 km",
+      "price": 65000,
+      "originalPrice": 89000,
+      "discount": "-27%",
+      "imageUrl": "https://images.unsplash.com/photo-1604573714289-312a6972f67c?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-023",
+      "restaurant": "Thai Yummy",
+      "dish": "Combo tom yum hải sản 2 người",
+      "category": "Món Thái",
+      "rating": 4.6,
+      "time": "25–25 phút",
+      "distance": "0.7 km",
+      "price": 169000,
+      "originalPrice": 229000,
+      "discount": "-26%",
+      "imageUrl": "https://images.unsplash.com/photo-1709433420510-1d3d65d7ac68?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-024",
+      "restaurant": "Lẩu Phố",
+      "dish": "Combo lẩu Thái chua cay 2 người",
+      "category": "Lẩu",
+      "rating": 4.7,
+      "time": "15–30 phút",
+      "distance": "1.1 km",
+      "price": 219000,
+      "originalPrice": 299000,
+      "discount": "-27%",
+      "imageUrl": "https://images.unsplash.com/photo-1784429611794-aecb6ebaef48?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-025",
+      "restaurant": "Lẩu Bò Nhà Gỗ",
+      "dish": "Lẩu bò nhúng giấm gia đình",
+      "category": "Lẩu",
+      "rating": 4.8,
+      "time": "20–35 phút",
+      "distance": "1.5 km",
+      "price": 289000,
+      "originalPrice": 369000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1783615287621-32081660a9cc?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-026",
+      "restaurant": "Nabe Nabe",
+      "dish": "Set lẩu Nhật đầy đủ topping",
+      "category": "Lẩu",
+      "rating": 4.9,
+      "time": "25–40 phút",
+      "distance": "1.9 km",
+      "price": 249000,
+      "originalPrice": 329000,
+      "discount": "-24%",
+      "imageUrl": "https://images.unsplash.com/photo-1567946008244-08f993981ba5?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-027",
+      "restaurant": "Biển Xanh",
+      "dish": "Combo tôm mực nướng muối ớt",
+      "category": "Hải sản",
+      "rating": 4.6,
+      "time": "15–25 phút",
+      "distance": "2.3 km",
+      "price": 199000,
+      "originalPrice": 269000,
+      "discount": "-26%",
+      "imageUrl": "https://images.unsplash.com/photo-1556906851-99df9cb88ad2?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-028",
+      "restaurant": "Ốc Đảo",
+      "dish": "Set ốc sốt bơ tỏi 4 món",
+      "category": "Hải sản",
+      "rating": 4.7,
+      "time": "20–30 phút",
+      "distance": "2.7 km",
+      "price": 179000,
+      "originalPrice": 239000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1709433420510-1d3d65d7ac68?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-029",
+      "restaurant": "Hải Sản 68",
+      "dish": "Cơm chiên hải sản & canh rong biển",
+      "category": "Hải sản",
+      "rating": 4.8,
+      "time": "25–35 phút",
+      "distance": "3.1 km",
+      "price": 89000,
+      "originalPrice": 115000,
+      "discount": "-23%",
+      "imageUrl": "https://images.unsplash.com/photo-1566705474094-5bf047ce2754?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-030",
+      "restaurant": "Bánh Mì Sài Gòn",
+      "dish": "Bánh mì thịt nướng đặc biệt",
+      "category": "Bánh mì",
+      "rating": 4.9,
+      "time": "15–40 phút",
+      "distance": "3.5 km",
+      "price": 32000,
+      "originalPrice": 42000,
+      "discount": "-24%",
+      "imageUrl": "https://images.unsplash.com/photo-1637926704492-d4e33859b0ab?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-031",
+      "restaurant": "Bami Cô Ba",
+      "dish": "Combo 2 bánh mì + 2 trà tắc",
+      "category": "Bánh mì",
+      "rating": 4.6,
+      "time": "20–25 phút",
+      "distance": "0.7 km",
+      "price": 69000,
+      "originalPrice": 98000,
+      "discount": "-30%",
+      "imageUrl": "https://images.unsplash.com/photo-1657137846299-9ce65bd8e1f2?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-032",
+      "restaurant": "Bánh Mì Chảo",
+      "dish": "Chảo bò né pate trứng",
+      "category": "Bánh mì",
+      "rating": 4.7,
+      "time": "25–30 phút",
+      "distance": "1.1 km",
+      "price": 59000,
+      "originalPrice": 75000,
+      "discount": "-21%",
+      "imageUrl": "https://images.unsplash.com/photo-1556073567-6cb8be5a1f62?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-033",
+      "restaurant": "Green Bowl",
+      "dish": "Salad ức gà nướng quả bơ",
+      "category": "Healthy",
+      "rating": 4.8,
+      "time": "15–35 phút",
+      "distance": "1.5 km",
+      "price": 79000,
+      "originalPrice": 99000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1654448165539-4e79dfe87fbf?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-034",
+      "restaurant": "Fit Kitchen",
+      "dish": "Combo eat clean 3 bữa",
+      "category": "Healthy",
+      "rating": 4.9,
+      "time": "20–40 phút",
+      "distance": "1.9 km",
+      "price": 179000,
+      "originalPrice": 225000,
+      "discount": "-20%",
+      "imageUrl": "https://images.unsplash.com/photo-1720331991748-51f3f7734132?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-035",
+      "restaurant": "Poke Daily",
+      "dish": "Poke cá hồi gạo lứt",
+      "category": "Healthy",
+      "rating": 4.6,
+      "time": "25–25 phút",
+      "distance": "2.3 km",
+      "price": 109000,
+      "originalPrice": 139000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1570010407126-ea435d529f21?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-036",
+      "restaurant": "Cơm Mẹ Nấu",
+      "dish": "Combo cơm gia đình 4 người",
+      "category": "Cơm",
+      "rating": 4.7,
+      "time": "15–30 phút",
+      "distance": "2.7 km",
+      "price": 259000,
+      "originalPrice": 349000,
+      "discount": "-26%",
+      "imageUrl": "https://images.unsplash.com/photo-1766050587783-1c90751275dd?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-037",
+      "restaurant": "Cơm Gà Hội An",
+      "dish": "Cơm gà xé Hội An full topping",
+      "category": "Cơm",
+      "rating": 4.8,
+      "time": "20–35 phút",
+      "distance": "3.1 km",
+      "price": 55000,
+      "originalPrice": 70000,
+      "discount": "-21%",
+      "imageUrl": "https://images.unsplash.com/photo-1604573714289-312a6972f67c?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-038",
+      "restaurant": "Cơm Niêu Việt",
+      "dish": "Cơm niêu cá kho & canh chua",
+      "category": "Cơm",
+      "rating": 4.9,
+      "time": "25–40 phút",
+      "distance": "3.5 km",
+      "price": 89000,
+      "originalPrice": 115000,
+      "discount": "-23%",
+      "imageUrl": "https://images.unsplash.com/photo-1566705474094-5bf047ce2754?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-039",
+      "restaurant": "Tea Station",
+      "dish": "Deal 1+1 trà sữa trân châu",
+      "category": "Đồ uống",
+      "rating": 4.6,
+      "time": "15–25 phút",
+      "distance": "0.7 km",
+      "price": 49000,
+      "originalPrice": 98000,
+      "discount": "-50%",
+      "imageUrl": "https://images.unsplash.com/photo-1710987812255-f8aaa57b96eb?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-040",
+      "restaurant": "Cà Phê Nhà",
+      "dish": "Combo cà phê muối & bánh ngọt",
+      "category": "Đồ uống",
+      "rating": 4.7,
+      "time": "20–30 phút",
+      "distance": "1.1 km",
+      "price": 55000,
+      "originalPrice": 75000,
+      "discount": "-27%",
+      "imageUrl": "https://images.unsplash.com/photo-1602982980223-b3bfda75ef81?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-041",
+      "restaurant": "Juice Lab",
+      "dish": "Set 3 chai nước ép detox",
+      "category": "Đồ uống",
+      "rating": 4.8,
+      "time": "25–35 phút",
+      "distance": "1.5 km",
+      "price": 99000,
+      "originalPrice": 135000,
+      "discount": "-27%",
+      "imageUrl": "https://images.unsplash.com/photo-1762621713352-138cb5294f65?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-042",
+      "restaurant": "Sweet Cloud",
+      "dish": "Bánh kem dâu mini",
+      "category": "Tráng miệng",
+      "rating": 4.9,
+      "time": "15–40 phút",
+      "distance": "1.9 km",
+      "price": 89000,
+      "originalPrice": 119000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1589162456279-9f1638f6990c?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-043",
+      "restaurant": "Mochi House",
+      "dish": "Combo mochi Nhật 8 vị",
+      "category": "Tráng miệng",
+      "rating": 4.6,
+      "time": "20–25 phút",
+      "distance": "2.3 km",
+      "price": 79000,
+      "originalPrice": 105000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1565791930219-931e2ec69325?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-044",
+      "restaurant": "Cake & Chill",
+      "dish": "Deal 2 bánh mousse bất kỳ",
+      "category": "Tráng miệng",
+      "rating": 4.7,
+      "time": "25–30 phút",
+      "distance": "2.7 km",
+      "price": 99000,
+      "originalPrice": 150000,
+      "discount": "-34%",
+      "imageUrl": "https://images.unsplash.com/photo-1722478347260-5aba978612ff?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-045",
+      "restaurant": "Xiên Nướng 199",
+      "dish": "Combo 10 xiên nướng tự chọn",
+      "category": "Ăn vặt",
+      "rating": 4.8,
+      "time": "15–35 phút",
+      "distance": "3.1 km",
+      "price": 99000,
+      "originalPrice": 140000,
+      "discount": "-29%",
+      "imageUrl": "https://images.unsplash.com/photo-1602982981037-950bfe25f4e1?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-046",
+      "restaurant": "Góc Ăn Vặt",
+      "dish": "Bánh tráng trộn & chân gà sốt Thái",
+      "category": "Ăn vặt",
+      "rating": 4.9,
+      "time": "20–40 phút",
+      "distance": "3.5 km",
+      "price": 69000,
+      "originalPrice": 92000,
+      "discount": "-25%",
+      "imageUrl": "https://images.unsplash.com/photo-1607492701914-4b00ed15ec94?auto=format&fit=crop&w=900&q=85",
+      "isCombo": false
+    },
+    {
+      "id": "food-047",
+      "restaurant": "Nhà Chay Mộc",
+      "dish": "Combo cơm chay thanh đạm",
+      "category": "Đồ chay",
+      "rating": 4.6,
+      "time": "25–25 phút",
+      "distance": "0.7 km",
+      "price": 69000,
+      "originalPrice": 89000,
+      "discount": "-22%",
+      "imageUrl": "https://images.unsplash.com/photo-1589570658214-002314b1520f?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-048",
+      "restaurant": "Pizza Party",
+      "dish": "Combo 2 pizza + gà + nước",
+      "category": "Pizza",
+      "rating": 4.7,
+      "time": "15–30 phút",
+      "distance": "1.1 km",
+      "price": 299000,
+      "originalPrice": 439000,
+      "discount": "-32%",
+      "imageUrl": "https://images.unsplash.com/photo-1617190055866-a579de31664e?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-049",
+      "restaurant": "Burger Bros",
+      "dish": "Combo 2 burger bò & khoai",
+      "category": "Burger",
+      "rating": 4.8,
+      "time": "20–35 phút",
+      "distance": "1.5 km",
+      "price": 149000,
+      "originalPrice": 210000,
+      "discount": "-29%",
+      "imageUrl": "https://images.unsplash.com/photo-1648775170273-dcbe48fb12a0?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    },
+    {
+      "id": "food-050",
+      "restaurant": "Chicken Party",
+      "dish": "Bucket 9 miếng gà đại tiệc",
+      "category": "Gà rán",
+      "rating": 4.9,
+      "time": "25–40 phút",
+      "distance": "1.9 km",
+      "price": 249000,
+      "originalPrice": 329000,
+      "discount": "-24%",
+      "imageUrl": "https://images.unsplash.com/photo-1730900737724-5b752e1ed3dd?auto=format&fit=crop&w=900&q=85",
+      "isCombo": true
+    }
+  ],
+  "details": {
+    "Cơm": {
+      "origin": "Sài Gòn, Việt Nam",
+      "story": "Cơm tấm vốn là bữa ăn bình dị của người Nam Bộ, sau đó trở thành một biểu tượng ẩm thực đường phố Sài Gòn với sườn nướng, bì và nước mắm pha.",
+      "ingredients": [
+        "Gạo tấm",
+        "Sườn heo",
+        "Bì thính",
+        "Trứng",
+        "Mỡ hành"
+      ],
+      "process": [
+        "Ướp sườn với mật ong",
+        "Nướng lửa than",
+        "Nấu cơm tấm",
+        "Pha nước mắm chua ngọt"
+      ]
+    },
+    "Bún / Phở": {
+      "origin": "Miền Bắc & miền Trung, Việt Nam",
+      "story": "Món nước Việt chú trọng phần nước dùng trong, thơm mùi gia vị và được ninh chậm nhiều giờ. Mỗi vùng lại có cách nêm nếm và loại sợi riêng.",
+      "ingredients": [
+        "Bánh phở hoặc bún",
+        "Xương bò",
+        "Thịt tươi",
+        "Rau thơm",
+        "Gia vị rang"
+      ],
+      "process": [
+        "Rang gia vị",
+        "Ninh nước dùng 8 giờ",
+        "Trụng sợi",
+        "Hoàn thiện cùng rau thơm"
+      ]
+    },
+    "Ăn vặt": {
+      "origin": "Ẩm thực đường phố châu Á",
+      "story": "Món ăn được biến tấu theo khẩu vị hiện đại, kết hợp sợi mì dai, xá xíu và phần sốt đậm vị đặc trưng của các quán ăn đường phố.",
+      "ingredients": [
+        "Mì tươi",
+        "Xá xíu",
+        "Rau xanh",
+        "Trứng",
+        "Sốt cay nhà làm"
+      ],
+      "process": [
+        "Luộc mì vừa chín",
+        "Áp chảo xá xíu",
+        "Trộn sốt",
+        "Thêm topping"
+      ]
+    },
+    "Đồ chay": {
+      "origin": "Ẩm thực chay Việt Nam",
+      "story": "Món chay Việt cân bằng vị ngọt tự nhiên từ rau củ và nấm, giữ cách chế biến nhẹ nhàng để tôn trọng hương vị nguyên bản.",
+      "ingredients": [
+        "Nấm tươi",
+        "Rau theo mùa",
+        "Bún gạo",
+        "Đậu hũ",
+        "Nước dùng củ quả"
+      ],
+      "process": [
+        "Hầm củ quả",
+        "Sơ chế nấm",
+        "Trụng bún",
+        "Trang trí rau thơm"
+      ]
+    },
+    "Burger": {
+      "origin": "Hamburg, Đức · phát triển tại Hoa Kỳ",
+      "story": "Hamburger bắt nguồn từ món thịt băm kiểu Hamburg, sau đó được kẹp cùng bánh mì tại Hoa Kỳ và trở thành một trong những món ăn nhanh phổ biến nhất thế giới.",
+      "ingredients": [
+        "Bò xay 100%",
+        "Bánh brioche",
+        "Phô mai cheddar",
+        "Rau tươi",
+        "Sốt đặc biệt"
+      ],
+      "process": [
+        "Tạo hình thịt",
+        "Áp chảo lửa lớn",
+        "Nướng bánh",
+        "Xếp lớp và hoàn thiện"
+      ]
+    },
+    "Gà rán": {
+      "origin": "Miền Nam Hoa Kỳ · biến tấu kiểu Hàn",
+      "story": "Kỹ thuật chiên gà giòn được phổ biến tại miền Nam Hoa Kỳ. Phiên bản hiện đại phủ sốt cay ngọt Hàn Quốc tạo lớp vỏ giòn nhưng vẫn mọng nước.",
+      "ingredients": [
+        "Gà tươi",
+        "Bột chiên gia vị",
+        "Sữa tươi",
+        "Tỏi",
+        "Sốt cay ngọt"
+      ],
+      "process": [
+        "Ướp gà 12 giờ",
+        "Phủ bột hai lớp",
+        "Chiên hai lần",
+        "Áo sốt trước khi giao"
+      ]
+    },
+    "Pizza": {
+      "origin": "Napoli, Ý",
+      "story": "Pizza hiện đại ra đời tại Napoli với đế bánh lên men, cà chua và phô mai. Món được nướng ở nhiệt độ cao để viền phồng và thơm đặc trưng.",
+      "ingredients": [
+        "Bột mì Ý",
+        "Cà chua",
+        "Mozzarella",
+        "Dầu ô liu",
+        "Topping tươi"
+      ],
+      "process": [
+        "Ủ bột 24 giờ",
+        "Cán đế thủ công",
+        "Phủ sốt và topping",
+        "Nướng nhiệt độ cao"
+      ]
+    },
+    "Fast Food": {
+      "origin": "Văn hóa ẩm thực đường phố Hoa Kỳ",
+      "story": "Các món ăn nhanh được tạo ra để tiện lợi nhưng vẫn giàu hương vị, từ hot dog cổ điển đến khoai chiên phủ sốt và phô mai.",
+      "ingredients": [
+        "Xúc xích bò",
+        "Khoai tây",
+        "Phô mai",
+        "Bánh mì",
+        "Sốt nhà làm"
+      ],
+      "process": [
+        "Nướng xúc xích",
+        "Chiên khoai giòn",
+        "Làm nóng bánh",
+        "Phủ sốt và topping"
+      ]
+    },
+    "Sushi": {
+      "origin": "Nhật Bản",
+      "story": "Sushi phát triển từ kỹ thuật bảo quản cá cùng cơm lên men, sau đó trở thành nghệ thuật cân bằng giữa cơm giấm, hải sản tươi và cách trình bày tinh tế.",
+      "ingredients": [
+        "Gạo Nhật",
+        "Cá tươi",
+        "Rong biển",
+        "Giấm gạo",
+        "Wasabi"
+      ],
+      "process": [
+        "Nấu và trộn cơm giấm",
+        "Sơ chế cá",
+        "Cuộn hoặc tạo hình",
+        "Cắt và đóng hộp lạnh"
+      ]
+    },
+    "Món Hàn": {
+      "origin": "Hàn Quốc",
+      "story": "Ẩm thực Hàn nổi bật với vị cay, thực phẩm lên men và nhiều món ăn kèm, tạo nên bữa ăn cân bằng giữa rau, thịt và tinh bột.",
+      "ingredients": [
+        "Gạo",
+        "Kimchi",
+        "Tương ớt Gochujang",
+        "Thịt bò",
+        "Rau củ"
+      ],
+      "process": [
+        "Ướp nguyên liệu",
+        "Nấu sốt",
+        "Xào hoặc hầm",
+        "Hoàn thiện cùng món ăn kèm"
+      ]
+    },
+    "Món Thái": {
+      "origin": "Thái Lan",
+      "story": "Món Thái kết hợp hài hòa vị chua, cay, mặn và ngọt với các hương liệu đặc trưng như sả, lá chanh và nước cốt dừa.",
+      "ingredients": [
+        "Sả",
+        "Lá chanh",
+        "Ớt",
+        "Nước cốt dừa",
+        "Hải sản tươi"
+      ],
+      "process": [
+        "Giã gia vị",
+        "Nấu sốt nền",
+        "Xào hoặc hầm",
+        "Cân bằng bốn vị"
+      ]
+    },
+    "Lẩu": {
+      "origin": "Văn hóa ẩm thực Đông Á",
+      "story": "Lẩu là bữa ăn quây quần, nơi nước dùng được giữ nóng và các nguyên liệu tươi được nhúng chín ngay tại bàn.",
+      "ingredients": [
+        "Nước dùng",
+        "Thịt tươi",
+        "Hải sản",
+        "Nấm",
+        "Rau theo mùa"
+      ],
+      "process": [
+        "Ninh nước dùng",
+        "Sơ chế topping",
+        "Chia phần",
+        "Đóng gói giữ nhiệt"
+      ]
+    },
+    "Hải sản": {
+      "origin": "Vùng biển Việt Nam",
+      "story": "Hải sản được chọn theo ngày và chế biến nhanh để giữ vị ngọt tự nhiên, kết hợp cùng các loại sốt đậm đà đặc trưng vùng biển.",
+      "ingredients": [
+        "Tôm",
+        "Mực",
+        "Cá",
+        "Tỏi",
+        "Gia vị biển"
+      ],
+      "process": [
+        "Chọn hải sản tươi",
+        "Làm sạch",
+        "Nướng hoặc xào nhanh",
+        "Phủ sốt"
+      ]
+    },
+    "Bánh mì": {
+      "origin": "Việt Nam · cảm hứng baguette Pháp",
+      "story": "Bánh mì Việt biến tấu baguette thành ổ bánh vỏ giòn ruột nhẹ, kẹp pate, thịt, đồ chua và rau thơm đậm bản sắc địa phương.",
+      "ingredients": [
+        "Bánh mì giòn",
+        "Pate",
+        "Thịt nướng",
+        "Đồ chua",
+        "Rau thơm"
+      ],
+      "process": [
+        "Nướng nóng bánh",
+        "Chế biến nhân",
+        "Phết sốt pate",
+        "Kẹp rau và thịt"
+      ]
+    },
+    "Healthy": {
+      "origin": "Ẩm thực cân bằng hiện đại",
+      "story": "Các phần ăn healthy được tính toán để cân bằng đạm, tinh bột tốt, chất xơ và chất béo lành mạnh mà vẫn đảm bảo hương vị.",
+      "ingredients": [
+        "Ức gà hoặc cá",
+        "Gạo lứt",
+        "Rau xanh",
+        "Quả bơ",
+        "Sốt ít béo"
+      ],
+      "process": [
+        "Cân định lượng",
+        "Nướng ít dầu",
+        "Sơ chế rau tươi",
+        "Chia phần cân bằng"
+      ]
+    },
+    "Đồ uống": {
+      "origin": "Văn hóa đồ uống châu Á",
+      "story": "Từ cà phê rang đậm đến trà sữa và nước ép, mỗi thức uống được pha theo đơn để giữ hương vị và độ tươi.",
+      "ingredients": [
+        "Trà hoặc cà phê",
+        "Sữa",
+        "Trái cây",
+        "Đường",
+        "Topping"
+      ],
+      "process": [
+        "Ủ trà hoặc pha cà phê",
+        "Chuẩn bị topping",
+        "Điều chỉnh độ ngọt",
+        "Đóng ly"
+      ]
+    },
+    "Tráng miệng": {
+      "origin": "Cảm hứng Á – Âu",
+      "story": "Các món ngọt kết hợp kỹ thuật làm bánh hiện đại với nguyên liệu châu Á, mang đến kết cấu mềm, nhẹ và vị ngọt vừa phải.",
+      "ingredients": [
+        "Bột mì",
+        "Kem sữa",
+        "Trái cây",
+        "Chocolate",
+        "Đường"
+      ],
+      "process": [
+        "Trộn nguyên liệu",
+        "Nướng hoặc làm lạnh",
+        "Trang trí",
+        "Đóng hộp giữ nhiệt"
+      ]
+    }
+  },
+  "fallbackDetail": {
+    "origin": "Cảm hứng ẩm thực hiện đại",
+    "story": "Món ăn được phát triển từ nguyên liệu tươi và công thức riêng của nhà hàng, cân bằng hương vị để phù hợp với bữa ăn hằng ngày.",
+    "ingredients": [
+      "Nguyên liệu tươi",
+      "Rau theo mùa",
+      "Gia vị nhà làm"
+    ],
+    "process": [
+      "Sơ chế",
+      "Chế biến theo đơn",
+      "Kiểm tra chất lượng",
+      "Đóng gói"
+    ]
+  }
+}

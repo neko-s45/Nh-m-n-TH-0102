@@ -1,0 +1,8 @@
+# Sao chép file này thành local.properties (file đó đã được .gitignore, KHÔNG commit).
+# Android Studio tự thêm dòng sdk.dir vào local.properties, đừng xoá.
+
+# Khoá API gửi trong header X-API-Key, phải khớp biến API_KEY khi chạy server
+api.key=dev-key
+
+# Emulator: 10.0.2.2 là máy tính của bạn. Điện thoại thật: dùng IP máy tính, ví dụ http://192.168.1.10:3000/
+base.url=http://10.0.2.2:3000/
