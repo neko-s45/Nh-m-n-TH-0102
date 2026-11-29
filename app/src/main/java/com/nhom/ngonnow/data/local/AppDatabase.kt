@@ -16,20 +16,31 @@ import androidx.room.RoomDatabase
         ProfileEntity::class,
         AddressEntity::class,
 
-        // --- Người 2: thêm FoodEntity::class, CategoryEntity::class, ReviewEntity::class ---
+        // --- Người 2 ---
+        FoodEntity::class,
+        CategoryEntity::class,
+        ReviewEntity::class,
 
-        // --- Người 3: thêm CartItemEntity::class, OrderEntity::class, OrderItemEntity::class ---
+        // --- Người 3 ---
+        CartItemEntity::class,
+        OrderEntity::class,
+        OrderItemEntity::class,
     ],
-    version = 1,
+    version = 4,
     exportSchema = false,
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun profileDao(): ProfileDao
     abstract fun addressDao(): AddressDao
 
-    // Người 2: abstract fun foodDao(): FoodDao ...
+    // --- Người 2 ---
+    abstract fun foodDao(): FoodDao
+    abstract fun categoryDao(): CategoryDao
+    abstract fun reviewDao(): ReviewDao
 
-    // Người 3: abstract fun orderDao(): OrderDao ...
+    // --- Người 3 ---
+    abstract fun cartDao(): CartDao
+    abstract fun orderDao(): OrderDao
 
     companion object {
         @Volatile

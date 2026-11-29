@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" >
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp">
+        <TextView android:id="@+id/title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Xác nhận đơn hàng" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/ink"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/nameLayout" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Họ và tên"
+            app:layout_constraintTop_toBottomOf="@id/title" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/customerName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/phoneLayout" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Số điện thoại"
+            app:layout_constraintTop_toBottomOf="@id/nameLayout" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/addressLayout" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Địa chỉ giao hàng"
+            app:layout_constraintTop_toBottomOf="@id/phoneLayout" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/address" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/noteLayout" style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Ghi chú (không bắt buộc)"
+            app:layout_constraintTop_toBottomOf="@id/addressLayout" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/paymentTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Phương thức thanh toán" android:textStyle="bold" android:textColor="@color/ink"
+            app:layout_constraintTop_toBottomOf="@id/noteLayout" app:layout_constraintStart_toStartOf="parent" />
+        <RadioGroup android:id="@+id/paymentGroup" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/paymentTitle" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <RadioButton android:id="@+id/paymentCod" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="Thanh toán khi nhận hàng (COD)" />
+            <RadioButton android:id="@+id/paymentOnline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thanh toán online" />
+        </RadioGroup>
+        <TextView android:id="@+id/paymentInfo" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="12sp"
+            app:layout_constraintTop_toBottomOf="@id/paymentGroup" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/placeOrderButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Đặt hàng COD"
+            app:layout_constraintTop_toBottomOf="@id/paymentInfo" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

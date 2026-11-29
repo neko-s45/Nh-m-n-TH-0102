@@ -25,20 +25,42 @@
         android:name="com.nhom.ngonnow.ui.profile.ProfileFragment"
         android:label="Cá nhân" />
 
-    <!-- NGƯỜI 2: thay bằng HomeFragment thật (và thêm DetailFragment) -->
+    <!-- NGƯỜI 2 -->
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.nhom.ngonnow.ui.placeholder.HomeFragment"
-        android:label="Trang chủ" />
+        android:name="com.nhom.ngonnow.ui.home.HomeFragment"
+        android:label="Trang chủ">
+        <action android:id="@+id/action_home_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.nhom.ngonnow.ui.detail.DetailFragment"
+        android:label="Chi tiết món">
+        <argument
+            android:name="foodId"
+            app:argType="string" />
+    </fragment>
 
-    <!-- NGƯỜI 3: thay bằng CartFragment, CheckoutFragment, OrdersFragment thật -->
+    <!-- NGƯỜI 3 -->
     <fragment
         android:id="@+id/cartFragment"
-        android:name="com.nhom.ngonnow.ui.placeholder.CartFragment"
-        android:label="Giỏ hàng" />
+        android:name="com.nhom.ngonnow.ui.cart.CartFragment"
+        android:label="Giỏ hàng">
+        <action android:id="@+id/action_cart_to_checkout" app:destination="@id/checkoutFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.nhom.ngonnow.ui.checkout.CheckoutFragment"
+        android:label="Thanh toán">
+        <action
+            android:id="@+id/action_checkout_to_orders"
+            app:destination="@id/ordersFragment"
+            app:popUpTo="@id/cartFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
     <fragment
         android:id="@+id/ordersFragment"
-        android:name="com.nhom.ngonnow.ui.placeholder.OrdersFragment"
+        android:name="com.nhom.ngonnow.ui.orders.OrdersFragment"
         android:label="Đơn hàng" />
 
     <!-- Action toàn cục: sau khi đăng nhập / đăng xuất -->

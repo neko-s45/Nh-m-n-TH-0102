@@ -17,6 +17,12 @@ val localProps = Properties().apply {
     if (f.exists()) f.inputStream().use { load(it) }
 }
 
+// NGƯỜI 3: đọc thông tin keystore từ keystore.properties (không commit lên Git)
+val keystoreProps = Properties().apply {
+    val f = rootProject.file("keystore.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+
 android {
     namespace = "com.nhom.ngonnow"
     compileSdk = 34
@@ -32,10 +38,26 @@ android {
         buildConfigField("String", "BASE_URL", "\"${localProps.getProperty("base.url", "http://10.0.2.2:3000/")}\"")
     }
 
+    signingConfigs {
+        create("release") {
+            // Chỉ cấu hình khi máy có keystore.properties; máy khác vẫn build debug bình thường
+            val storePath = keystoreProps.getProperty("storeFile")
+            if (storePath != null) {
+                storeFile = rootProject.file(storePath)
+                storePassword = keystoreProps.getProperty("storePassword")
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                keyPassword = keystoreProps.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            // Giữ false: bật true thì R8 có thể đổi tên trường làm Gson/Room hỏng (cần keep rules + test kỹ)
             isMinifyEnabled = false
-            // NGƯỜI 3: cấu hình signingConfig (Keystore) ở đây khi đóng gói APK/AAB
+            // Quy tắc giữ lớp khi bật R8 (xem docs/YEU_CAU_7_DONG_GOI_VA_KIEM_TRA.md, mục 5)
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
     compileOptions {
