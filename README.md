@@ -58,6 +58,6 @@ Kịch bản demo: đăng ký → thêm địa chỉ → bật chế độ máy 
 ## 5. Việc còn lại theo yêu cầu môn
 
 - [ ] Người 2, 3 hoàn thiện luồng của mình theo mục 2.
-- [ ] Người 3: Keystore + ký APK Release / AAB (khai báo `signingConfigs` trong `app/build.gradle.kts`).
+- [ ] Người 3: Keystore + ký APK Release / AAB: làm theo `docs/YEU_CAU_7_DONG_GOI_VA_KIEM_TRA.md`.
 - [ ] Cả nhóm: chạy LeakCanary (đã bật sẵn cho bản debug) và Android Profiler trên màn của mình, chụp ảnh đưa vào báo cáo.
 - [ ] Văn bản hiển thị đang viết thẳng trong layout; nếu giảng viên yêu cầu thì chuyển sang `strings.xml`.

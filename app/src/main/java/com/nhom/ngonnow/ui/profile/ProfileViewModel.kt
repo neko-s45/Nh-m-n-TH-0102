@@ -4,6 +4,8 @@ import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.asLiveData
+import androidx.lifecycle.switchMap
 import androidx.lifecycle.viewModelScope
 import com.nhom.ngonnow.NgonNowApp
 import com.nhom.ngonnow.core.Event
@@ -16,10 +18,18 @@ import kotlinx.coroutines.launch
 class ProfileViewModel(app: Application) : AndroidViewModel(app) {
     private val nowApp = app as NgonNowApp
     private val repo = nowApp.profileRepository
-    private val uid = nowApp.secureStore.uid.orEmpty()
 
-    val profile: LiveData<ProfileEntity?> = repo.profile(uid)
-    val addresses: LiveData<List<AddressEntity>> = repo.addresses(uid)
+    /** Luôn lấy uid hiện tại lúc gọi, không lưu cố định lúc ViewModel được tạo. */
+    private val uid: String get() = nowApp.secureStore.uid.orEmpty()
+    private val uidLive = nowApp.secureStore.uidFlow.asLiveData()
+
+    // Đổi tài khoản thì tự chuyển sang hồ sơ/địa chỉ của tài khoản mới
+    val profile: LiveData<ProfileEntity?> = uidLive.switchMap { id ->
+        if (id == null) MutableLiveData<ProfileEntity?>(null) else repo.profile(id)
+    }
+    val addresses: LiveData<List<AddressEntity>> = uidLive.switchMap { id ->
+        if (id == null) MutableLiveData<List<AddressEntity>>(emptyList()) else repo.addresses(id)
+    }
     val isOnline: LiveData<Boolean> = nowApp.networkMonitor.isOnline
 
     private val _syncState = MutableLiveData<UiState<Unit>>()

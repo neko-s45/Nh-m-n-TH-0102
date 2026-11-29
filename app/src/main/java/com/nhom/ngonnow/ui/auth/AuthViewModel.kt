@@ -24,14 +24,14 @@ class AuthViewModel(app: Application) : AndroidViewModel(app) {
     val reset: LiveData<UiState<Unit>?> = _reset
 
     fun login(email: String, password: String) {
-        val mail = email.trim()
+        val mail = email.trim().lowercase()
         validateEmail(mail)?.let { _login.value = UiState.Error(it); return }
         if (password.isEmpty()) { _login.value = UiState.Error("Vui lòng nhập mật khẩu"); return }
         run(_login) { repo.login(mail, password) }
     }
 
     fun register(name: String, email: String, password: String, confirm: String) {
-        val mail = email.trim()
+        val mail = email.trim().lowercase()
         when {
             name.isBlank() -> { _register.value = UiState.Error("Vui lòng nhập họ tên"); return }
             validateEmail(mail) != null -> { _register.value = UiState.Error(validateEmail(mail)!!); return }
@@ -42,7 +42,7 @@ class AuthViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun sendReset(email: String) {
-        val mail = email.trim()
+        val mail = email.trim().lowercase()
         validateEmail(mail)?.let { _reset.value = UiState.Error(it); return }
         run(_reset) { repo.sendPasswordReset(mail) }
     }
@@ -61,9 +61,15 @@ class AuthViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
+    /** Chỉ chấp nhận Gmail theo yêu cầu của nhóm: ten@gmail.com (dùng chung cho đăng nhập, đăng ký, quên mật khẩu). */
     private fun validateEmail(email: String): String? = when {
         email.isEmpty() -> "Vui lòng nhập email"
         !Patterns.EMAIL_ADDRESS.matcher(email).matches() -> "Email không hợp lệ"
+        !GMAIL_REGEX.matches(email) -> "Chỉ chấp nhận email dạng tenban@gmail.com"
         else -> null
+    }
+
+    private companion object {
+        val GMAIL_REGEX = Regex("^[a-z0-9._%+-]+@gmail\\.com$")
     }
 }

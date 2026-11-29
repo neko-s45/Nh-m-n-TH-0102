@@ -5,6 +5,8 @@ import android.content.SharedPreferences
 import androidx.core.content.edit
 import androidx.security.crypto.EncryptedSharedPreferences
 import androidx.security.crypto.MasterKey
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 
 /**
  * Lưu phiên đăng nhập bằng EncryptedSharedPreferences (khoá AES256 trong Android Keystore).
@@ -12,6 +14,10 @@ import androidx.security.crypto.MasterKey
  */
 class SecureStore(private val context: Context) {
     private val prefs: SharedPreferences = create()
+
+    /** uid đang đăng nhập (null = chưa đăng nhập). Đổi khi đăng nhập/đăng xuất để các màn tự chuyển sang dữ liệu của tài khoản mới. */
+    private val _uidFlow = MutableStateFlow(prefs.getString(KEY_UID, null))
+    val uidFlow: StateFlow<String?> = _uidFlow
 
     private fun create(): SharedPreferences = try {
         build()
@@ -34,13 +40,19 @@ class SecureStore(private val context: Context) {
     val email: String? get() = prefs.getString(KEY_EMAIL, null)
     val name: String? get() = prefs.getString(KEY_NAME, null)
 
-    fun saveSession(uid: String, email: String, name: String) = prefs.edit {
-        putString(KEY_UID, uid)
-        putString(KEY_EMAIL, email)
-        putString(KEY_NAME, name)
+    fun saveSession(uid: String, email: String, name: String) {
+        prefs.edit {
+            putString(KEY_UID, uid)
+            putString(KEY_EMAIL, email)
+            putString(KEY_NAME, name)
+        }
+        _uidFlow.value = uid
     }
 
-    fun clear() = prefs.edit { clear() }
+    fun clear() {
+        prefs.edit { clear() }
+        _uidFlow.value = null
+    }
 
     private companion object {
         const val FILE = "secure_session"
